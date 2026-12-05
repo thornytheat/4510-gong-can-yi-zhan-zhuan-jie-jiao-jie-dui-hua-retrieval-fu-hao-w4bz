@@ -1,0 +1,12 @@
+{
+  "id": "opening-request",
+  "text": "餐单移交",
+  "at": 1790003900,
+  "start": 1790016000,
+  "stop": 1790019200,
+  "filters": {
+    "desk": "maple",
+    "duty": "receive"
+  },
+  "limit": 4
+}

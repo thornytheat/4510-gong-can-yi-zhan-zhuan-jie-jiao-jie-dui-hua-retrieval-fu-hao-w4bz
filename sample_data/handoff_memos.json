@@ -1,0 +1,311 @@
+{
+  "effective": 1790000000,
+  "reader": {
+    "name": "maple-liaison",
+    "roles": [
+      "dispatcher"
+    ]
+  },
+  "catalog": [
+    {
+      "key": "H-12",
+      "title": "接收转介 保温袋签收",
+      "content": "接收站先核对保温袋标记。\n交接结束前请当班人员签收。",
+      "aliases": [
+        "转介 交接"
+      ],
+      "region": "east",
+      "family": "ask-handoff",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "dispatcher"
+      ],
+      "attrs": {
+        "memo": "cross-desk-delivery",
+        "edition": 4,
+        "section": 12,
+        "desk": "maple",
+        "duty": "receive",
+        "scope": "maple-intake",
+        "lead_minutes": 25,
+        "plan_minutes": 20,
+        "steps": [
+          "交接",
+          "保温袋",
+          "签收",
+          "转介"
+        ],
+        "transfers": [
+          "fridge",
+          "locker"
+        ],
+        "accepts_temp_log": 1,
+        "form_languages": [
+          "zh-cn"
+        ]
+      }
+    },
+    {
+      "key": "H-18",
+      "title": "共餐转介 接收台交接",
+      "content": "交接时先报清餐批次和接收时间。\n签收后写入当日交接本。",
+      "aliases": [
+        "转介 交接"
+      ],
+      "region": "east",
+      "family": "ask-handoff",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "memo": "cross-desk-delivery",
+        "edition": 4,
+        "section": 18,
+        "desk": "all",
+        "duty": "both",
+        "lead_minutes": 25,
+        "plan_minutes": 20,
+        "steps": [
+          "交接",
+          "保温袋",
+          "签收",
+          "转介"
+        ],
+        "transfers": [
+          "fridge",
+          "locker"
+        ],
+        "accepts_temp_log": 1,
+        "form_languages": [
+          "zh-cn"
+        ]
+      }
+    },
+    {
+      "key": "H-21",
+      "title": "另一驿站 转介 交接",
+      "content": "柏林街驿站另核对餐车停靠记录。",
+      "aliases": [
+        "转介 交接"
+      ],
+      "region": "east",
+      "family": "ask-handoff",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "dispatcher"
+      ],
+      "attrs": {
+        "memo": "cross-desk-delivery",
+        "edition": 4,
+        "section": 21,
+        "desk": "pine",
+        "duty": "both",
+        "scope": "pine-intake",
+        "lead_minutes": 25,
+        "plan_minutes": 20,
+        "steps": [
+          "交接",
+          "保温袋",
+          "签收",
+          "转介"
+        ],
+        "transfers": [
+          "fridge",
+          "locker"
+        ],
+        "accepts_temp_log": 1,
+        "form_languages": [
+          "zh-cn"
+        ]
+      }
+    },
+    {
+      "key": "H-27",
+      "title": "枫桥转介发出站流程",
+      "content": "发出站填写送餐时间。\n保温袋留在准备间等待清点。",
+      "aliases": [
+        "转介 交接"
+      ],
+      "region": "east",
+      "family": "ask-handoff",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "memo": "cross-desk-delivery",
+        "edition": 4,
+        "section": 27,
+        "desk": "maple",
+        "duty": "send",
+        "lead_minutes": 25,
+        "plan_minutes": 20,
+        "steps": [
+          "交接",
+          "保温袋",
+          "签收",
+          "转介"
+        ],
+        "transfers": [
+          "fridge",
+          "locker"
+        ],
+        "accepts_temp_log": 1,
+        "form_languages": [
+          "zh-cn"
+        ]
+      }
+    },
+    {
+      "key": "H-30",
+      "title": "交接临时停靠说明",
+      "content": "前日交接临时安排已超过保存时间。",
+      "aliases": [
+        "转介 交接"
+      ],
+      "region": "east",
+      "family": "ask-handoff",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 1790012200,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "memo": "cross-desk-delivery",
+        "edition": 4,
+        "section": 30,
+        "desk": "maple",
+        "duty": "both",
+        "lead_minutes": 25,
+        "plan_minutes": 20,
+        "steps": [
+          "交接",
+          "保温袋",
+          "签收",
+          "转介"
+        ],
+        "transfers": [
+          "fridge",
+          "locker"
+        ],
+        "accepts_temp_log": 1,
+        "form_languages": [
+          "zh-cn"
+        ]
+      }
+    },
+    {
+      "key": "H-41",
+      "title": "备用站转介交接",
+      "content": "交接窗口在晚餐前关闭。",
+      "aliases": [
+        "转介 交接"
+      ],
+      "region": "east",
+      "family": "ask-handoff",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "memo": "cross-desk-delivery",
+        "edition": 4,
+        "section": 41,
+        "desk": "maple",
+        "duty": "both",
+        "lead_minutes": 21,
+        "plan_minutes": 20,
+        "steps": [
+          "交接",
+          "保温袋",
+          "签收",
+          "转介"
+        ],
+        "transfers": [
+          "fridge",
+          "locker"
+        ],
+        "accepts_temp_log": 1,
+        "form_languages": [
+          "zh-cn"
+        ]
+      }
+    }
+  ],
+  "dictionary": [
+    {
+      "key": "desk-words",
+      "from": "餐单移交",
+      "to": "转介 交接",
+      "mode": "replace",
+      "priority": 5
+    },
+    {
+      "key": "general-note",
+      "from": "查一查",
+      "to": "转介 交接",
+      "mode": "expand",
+      "priority": 1
+    }
+  ],
+  "policy": [
+    {
+      "key": "limited-reader",
+      "action": "grant",
+      "axis": "scope",
+      "target": "maple-intake",
+      "reason": "STATION_DUTY_LINK",
+      "subject": "maple-liaison",
+      "starts": 1790000000,
+      "ends": 4000000000
+    }
+  ],
+  "signals": [
+    {
+      "key": "0-original",
+      "subject": "H-12",
+      "schema": "meal-window.v1",
+      "sampled": 1790003500,
+      "arrived": 1790003510,
+      "values": {
+        "window_open": 1,
+        "desk_minutes": 42
+      }
+    },
+    {
+      "key": "1-original",
+      "subject": "H-18",
+      "schema": "meal-window.v1",
+      "sampled": 1790003500,
+      "arrived": 1790003510,
+      "values": {
+        "window_open": 1,
+        "desk_minutes": 33
+      }
+    }
+  ],
+  "query": {
+    "id": "opening-request",
+    "text": "餐单移交",
+    "at": 1790003900,
+    "start": 1790016000,
+    "stop": 1790019200,
+    "filters": {
+      "desk": "maple",
+      "duty": "receive"
+    },
+    "limit": 4
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "intent": "ask-handoff",
+  "attributes": {
+    "memo": {
+      "type": "text"
+    },
+    "edition": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "section": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "desk": {
+      "type": "text"
+    },
+    "duty": {
+      "type": "text"
+    },
+    "scope": {
+      "type": "text",
+      "default": null
+    },
+    "lead_minutes": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "plan_minutes": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "steps": {
+      "type": "set"
+    },
+    "transfers": {
+      "type": "set"
+    },
+    "accepts_temp_log": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "form_languages": {
+      "type": "set"
+    }
+  },
+  "filters": {
+    "desk": {
+      "type": "text"
+    },
+    "duty": {
+      "type": "text"
+    },
+    "delivery_mode": {
+      "type": "text"
+    },
+    "temperature_log": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "form_language": {
+      "type": "text"
+    }
+  },
+  "schemas": {
+    "meal-window.v1": {
+      "window_open": [
+        0,
+        1
+      ],
+      "desk_minutes": [
+        0,
+        240
+      ]
+    }
+  },
+  "channels": {
+    "desk-procedure": 0.9,
+    "phrase-lines": 0.85
+  },
+  "result": "citations",
+  "signal_ttl": 21000,
+  "confidential": true,
+  "max_quotes_per_desk": 3
+}
