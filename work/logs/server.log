@@ -1,0 +1,7 @@
+mealhandoff listening at 127.0.0.1:18209
+127.0.0.1 - - [05/Dec/2026 11:42:36] "GET /healthz HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 11:42:36] "GET /routes HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 11:42:36] "POST /api/ask-handoff HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 11:42:36] "GET /api/receipt/turn-receive-followup HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 11:42:36] "GET /api/receipt/turn-send-opening HTTP/1.1" 409 -
+127.0.0.1 - - [05/Dec/2026 11:42:36] "GET /api/receipt/turn-receive-followup HTTP/1.1" 404 -

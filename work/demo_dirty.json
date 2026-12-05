@@ -1,0 +1,827 @@
+{
+  "before": {
+    "id": "opening-request",
+    "query": {
+      "normalized": "转介 交接",
+      "terms": [
+        "转介",
+        "交接"
+      ],
+      "changes": [
+        {
+          "rule": "desk-words",
+          "span": [
+            0,
+            4
+          ],
+          "original": "餐单移交",
+          "replacement": "转介 交接",
+          "mode": "replace"
+        }
+      ],
+      "region": "",
+      "intent": "ask-handoff",
+      "at": 1790016000,
+      "context": "none"
+    },
+    "editions": {
+      "catalog": {
+        "revision": 1,
+        "effective": 1790000000,
+        "digest": "9628d79567c64fab17482466986c1e5d71e51b9bf07a8602df09be22c94c243e"
+      },
+      "dictionary": {
+        "revision": 1,
+        "effective": 1790000000,
+        "digest": "3e399b16e12a8f839608cd02355bc604b17619d4c08b4614d61483120c9351bd"
+      },
+      "policy": {
+        "revision": 1,
+        "effective": 1790000000,
+        "digest": "8bf05a6aa0ba1161725cb49bc21a024aaaf8ad7ab35afbcf78466694983a452c"
+      },
+      "signals": {
+        "revision": 1,
+        "effective": 1790000000,
+        "digest": "6b5af97ccd6e880ba407a8ee20084806695bea35003c7895e4b651b78dbdcb43"
+      },
+      "window": ""
+    },
+    "live_binding": "219cca16fa8d18cb4c7767dbce47fc210f5b857e35597627b0183e007f2d284d",
+    "version_record": [
+      {
+        "register": "catalog",
+        "used_revision": 1,
+        "observed_revision": 1,
+        "as_of_revision": false,
+        "content_digest": "9628d79567c64fab17482466986c1e5d71e51b9bf07a8602df09be22c94c243e"
+      },
+      {
+        "register": "dictionary",
+        "used_revision": 1,
+        "observed_revision": 1,
+        "as_of_revision": false,
+        "content_digest": "3e399b16e12a8f839608cd02355bc604b17619d4c08b4614d61483120c9351bd"
+      },
+      {
+        "register": "policy",
+        "used_revision": 1,
+        "observed_revision": 1,
+        "as_of_revision": false,
+        "content_digest": "8bf05a6aa0ba1161725cb49bc21a024aaaf8ad7ab35afbcf78466694983a452c"
+      },
+      {
+        "register": "signals",
+        "used_revision": 1,
+        "observed_revision": 1,
+        "as_of_revision": false,
+        "content_digest": "6b5af97ccd6e880ba407a8ee20084806695bea35003c7895e4b651b78dbdcb43"
+      }
+    ],
+    "decision": {
+      "reason": "HANDOFF_EVIDENCE",
+      "omitted": {}
+    },
+    "citations": [
+      {
+        "source_id": "H-41",
+        "memo": "cross-desk-delivery",
+        "edition": 4,
+        "section": 41,
+        "desk": "maple",
+        "duty": "both",
+        "cutoff": 1790019200,
+        "quote": "交接窗口在晚餐前关闭。",
+        "span": [
+          0,
+          11
+        ],
+        "controls": {
+          "station": "maple",
+          "memo_edition": 4,
+          "contact_window": 1790019200,
+          "accepted_modes": [
+            "fridge",
+            "locker"
+          ],
+          "approval_required": true
+        },
+        "corroboration": {
+          "primary_lane": 2,
+          "confirming_lane": 1,
+          "plan_minutes": 20,
+          "section": 41,
+          "lead_minutes": 21,
+          "retrieval_weight": 0.17541667
+        },
+        "placement": {
+          "original_position": 1,
+          "accepted_unit": "maple",
+          "edition": 4,
+          "section": 41,
+          "authority_status": "DECLARED"
+        }
+      },
+      {
+        "source_id": "H-12",
+        "memo": "cross-desk-delivery",
+        "edition": 4,
+        "section": 12,
+        "desk": "maple",
+        "duty": "receive",
+        "cutoff": 1790019200,
+        "quote": "交接结束前请当班人员签收。",
+        "span": [
+          13,
+          26
+        ],
+        "controls": {
+          "station": "maple",
+          "memo_edition": 4,
+          "contact_window": 1790019200,
+          "accepted_modes": [
+            "fridge",
+            "locker"
+          ],
+          "approval_required": true
+        },
+        "corroboration": {
+          "primary_lane": 1,
+          "confirming_lane": 2,
+          "plan_minutes": 20,
+          "section": 12,
+          "lead_minutes": 25,
+          "retrieval_weight": 0.17194853
+        },
+        "placement": {
+          "original_position": 2,
+          "accepted_unit": "maple",
+          "edition": 4,
+          "section": 12,
+          "authority_status": "DECLARED"
+        }
+      },
+      {
+        "source_id": "H-18",
+        "memo": "cross-desk-delivery",
+        "edition": 4,
+        "section": 18,
+        "desk": "all",
+        "duty": "both",
+        "cutoff": 1790019200,
+        "quote": "交接时先报清餐批次和接收时间。",
+        "span": [
+          0,
+          15
+        ],
+        "controls": {
+          "station": "all",
+          "memo_edition": 4,
+          "contact_window": 1790019200,
+          "accepted_modes": [
+            "fridge",
+            "locker"
+          ],
+          "approval_required": true
+        },
+        "corroboration": {
+          "primary_lane": null,
+          "confirming_lane": 3,
+          "plan_minutes": 20,
+          "section": 18,
+          "lead_minutes": 25,
+          "retrieval_weight": 0.11666667
+        },
+        "placement": {
+          "original_position": 3,
+          "accepted_unit": "all",
+          "edition": 4,
+          "section": 18,
+          "authority_status": "DECLARED"
+        }
+      },
+      {
+        "source_id": "H-18",
+        "memo": "cross-desk-delivery",
+        "edition": 4,
+        "section": 18,
+        "desk": "all",
+        "duty": "both",
+        "cutoff": 1790019200,
+        "quote": "签收后写入当日交接本。",
+        "span": [
+          16,
+          27
+        ],
+        "controls": {
+          "station": "all",
+          "memo_edition": 4,
+          "contact_window": 1790019200,
+          "accepted_modes": [
+            "fridge",
+            "locker"
+          ],
+          "approval_required": true
+        },
+        "corroboration": {
+          "primary_lane": null,
+          "confirming_lane": 3,
+          "plan_minutes": 20,
+          "section": 18,
+          "lead_minutes": 25,
+          "retrieval_weight": 0.11666667
+        },
+        "placement": {
+          "original_position": 4,
+          "accepted_unit": "all",
+          "edition": 4,
+          "section": 18,
+          "authority_status": "DECLARED"
+        }
+      }
+    ],
+    "evidence": {
+      "retrieval": {
+        "reason": "RECALLED",
+        "returned": 3,
+        "lanes": {
+          "register": {
+            "qualified": 3,
+            "selected": 3
+          },
+          "desk-procedure": {
+            "qualified": 2,
+            "selected": 2
+          },
+          "phrase-lines": {
+            "qualified": 3,
+            "selected": 3
+          }
+        },
+        "agreement": {
+          "multi_source": 3,
+          "exclusive": {},
+          "largest_rank_gap": 2,
+          "rank_ceiling": {
+            "register": [
+              1,
+              3
+            ],
+            "desk-procedure": [
+              1,
+              2
+            ],
+            "phrase-lines": [
+              1,
+              3
+            ]
+          }
+        }
+      },
+      "availability": "VISIBLE_SCOPE_ONLY"
+    },
+    "answer": "交接窗口在晚餐前关闭。 [cross-desk-delivery §41]\n交接结束前请当班人员签收。 [cross-desk-delivery §12]\n交接时先报清餐批次和接收时间。 [cross-desk-delivery §18]\n签收后写入当日交接本。 [cross-desk-delivery §18]",
+    "coverage": {
+      "maple": {
+        "sources": [
+          "cross-desk-delivery"
+        ],
+        "seconds_remaining": 3200,
+        "duties": [
+          "both",
+          "receive"
+        ]
+      },
+      "all": {
+        "sources": [
+          "cross-desk-delivery"
+        ],
+        "seconds_remaining": 3200,
+        "duties": [
+          "both"
+        ]
+      }
+    },
+    "context": {
+      "desk": "maple",
+      "duty": "receive"
+    },
+    "handoff_audit": {
+      "region": "",
+      "requested_desk": "maple",
+      "valid_bounds": [
+        1790016000,
+        1790019200
+      ],
+      "issues": [
+        {
+          "memo": "cross-desk-delivery",
+          "edition": 4,
+          "section": 41,
+          "operation": "H-41"
+        },
+        {
+          "memo": "cross-desk-delivery",
+          "edition": 4,
+          "section": 12,
+          "operation": "H-12"
+        },
+        {
+          "memo": "cross-desk-delivery",
+          "edition": 4,
+          "section": 18,
+          "operation": "H-18"
+        },
+        {
+          "memo": "cross-desk-delivery",
+          "edition": 4,
+          "section": 18,
+          "operation": "H-18"
+        }
+      ],
+      "column_values": {
+        "memo": [
+          "cross-desk-delivery"
+        ],
+        "edition": [
+          4
+        ],
+        "section": [
+          12,
+          18,
+          41
+        ]
+      },
+      "unset_fields": []
+    },
+    "trace": {
+      "id": "opening-request",
+      "query": "转介 交接",
+      "registered_scope": "",
+      "edition_sources": {
+        "catalog": 1,
+        "dictionary": 1,
+        "policy": 1,
+        "signals": 1
+      },
+      "decided": "HANDOFF_EVIDENCE",
+      "result_digest": "e8b975830f3893f2dc97df86cbeca7a66ac9803dcac408be7ebe21b9eb952e91",
+      "business_digest": "e83f69ff175344f15110c1ffac42d75d0f531fdd68d42dc19714993e6b386ecb"
+    }
+  },
+  "changes": [
+    {
+      "ticket": "counter-revision",
+      "state": "staged",
+      "channel": "catalog",
+      "accepted": [
+        "H-18"
+      ],
+      "rejected": [
+        {
+          "key": "unclear-entry",
+          "line": 2,
+          "message": "含有该业务登记册未声明的字段：unexpected",
+          "reason": "UNKNOWN_ATTRIBUTE"
+        },
+        {
+          "key": "H-18",
+          "line": 3,
+          "message": "同一事务只能修改该条目一次",
+          "reason": "DUPLICATE_KEY"
+        }
+      ],
+      "index_delta": {
+        "added_terms": 8,
+        "changed_entries": 1,
+        "removed_terms": 0
+      }
+    },
+    {
+      "ticket": "counter-revision",
+      "channel": "catalog",
+      "state": "released",
+      "edition": {
+        "revision": 2,
+        "effective": 1790004810,
+        "digest": "982a404048183e03ec0261fd9094c7f2866d25136c34ceb04274b8e3d1b08d48"
+      },
+      "accepted": [
+        "H-18"
+      ],
+      "rejected": [
+        {
+          "key": "unclear-entry",
+          "line": 2,
+          "message": "含有该业务登记册未声明的字段：unexpected",
+          "reason": "UNKNOWN_ATTRIBUTE"
+        },
+        {
+          "key": "H-18",
+          "line": 3,
+          "message": "同一事务只能修改该条目一次",
+          "reason": "DUPLICATE_KEY"
+        }
+      ]
+    },
+    {
+      "ticket": "restriction-notice",
+      "state": "staged",
+      "channel": "policy",
+      "accepted": [
+        "limited-reader"
+      ],
+      "rejected": []
+    },
+    {
+      "ticket": "restriction-notice",
+      "channel": "policy",
+      "state": "released",
+      "edition": {
+        "revision": 2,
+        "effective": 1790004960,
+        "digest": "688355c76368bcaa44068c2136869d46d3b8827a379e60bee65bb33e34bffb0a"
+      },
+      "accepted": [
+        "limited-reader"
+      ],
+      "rejected": []
+    },
+    {
+      "ticket": "counter-arrivals",
+      "state": "staged",
+      "channel": "signals",
+      "accepted": [
+        "fresh-counter",
+        "arrives-after-cutoff"
+      ],
+      "rejected": [
+        {
+          "key": "unsupported",
+          "line": 1,
+          "message": "未登记的观测版式",
+          "reason": "UNKNOWN_SIGNAL_SCHEMA"
+        },
+        {
+          "key": "wrong-clock-order",
+          "line": 2,
+          "message": "观测到达时间早于采样时间",
+          "reason": "ARRIVAL_ORDER"
+        }
+      ]
+    },
+    {
+      "ticket": "counter-arrivals",
+      "channel": "signals",
+      "state": "released",
+      "edition": {
+        "revision": 2,
+        "effective": 1790005080,
+        "digest": "e1f9df57ecb7c0f14adab6617275528e17bfc25076145609faca40ad5e9b9364"
+      },
+      "accepted": [
+        "fresh-counter",
+        "arrives-after-cutoff"
+      ],
+      "rejected": [
+        {
+          "key": "unsupported",
+          "line": 1,
+          "message": "未登记的观测版式",
+          "reason": "UNKNOWN_SIGNAL_SCHEMA"
+        },
+        {
+          "key": "wrong-clock-order",
+          "line": 2,
+          "message": "观测到达时间早于采样时间",
+          "reason": "ARRIVAL_ORDER"
+        }
+      ]
+    }
+  ],
+  "after_reopen": {
+    "id": "revision-request",
+    "query": {
+      "normalized": "转介 交接",
+      "terms": [
+        "转介",
+        "交接"
+      ],
+      "changes": [
+        {
+          "rule": "desk-words",
+          "span": [
+            0,
+            4
+          ],
+          "original": "餐单移交",
+          "replacement": "转介 交接",
+          "mode": "replace"
+        }
+      ],
+      "region": "",
+      "intent": "ask-handoff",
+      "at": 1790016000,
+      "context": "expired"
+    },
+    "editions": {
+      "catalog": {
+        "revision": 2,
+        "effective": 1790004810,
+        "digest": "982a404048183e03ec0261fd9094c7f2866d25136c34ceb04274b8e3d1b08d48"
+      },
+      "dictionary": {
+        "revision": 1,
+        "effective": 1790000000,
+        "digest": "3e399b16e12a8f839608cd02355bc604b17619d4c08b4614d61483120c9351bd"
+      },
+      "policy": {
+        "revision": 2,
+        "effective": 1790004960,
+        "digest": "688355c76368bcaa44068c2136869d46d3b8827a379e60bee65bb33e34bffb0a"
+      },
+      "signals": {
+        "revision": 2,
+        "effective": 1790005080,
+        "digest": "e1f9df57ecb7c0f14adab6617275528e17bfc25076145609faca40ad5e9b9364"
+      },
+      "window": ""
+    },
+    "live_binding": "a19d00fe2edb53430bb8994462dea1fd2e49d9a6120914fb2c12594c76ba38a6",
+    "version_record": [
+      {
+        "register": "catalog",
+        "used_revision": 2,
+        "observed_revision": 2,
+        "as_of_revision": false,
+        "content_digest": "982a404048183e03ec0261fd9094c7f2866d25136c34ceb04274b8e3d1b08d48"
+      },
+      {
+        "register": "dictionary",
+        "used_revision": 1,
+        "observed_revision": 1,
+        "as_of_revision": false,
+        "content_digest": "3e399b16e12a8f839608cd02355bc604b17619d4c08b4614d61483120c9351bd"
+      },
+      {
+        "register": "policy",
+        "used_revision": 2,
+        "observed_revision": 2,
+        "as_of_revision": false,
+        "content_digest": "688355c76368bcaa44068c2136869d46d3b8827a379e60bee65bb33e34bffb0a"
+      },
+      {
+        "register": "signals",
+        "used_revision": 2,
+        "observed_revision": 2,
+        "as_of_revision": false,
+        "content_digest": "e1f9df57ecb7c0f14adab6617275528e17bfc25076145609faca40ad5e9b9364"
+      }
+    ],
+    "decision": {
+      "reason": "HANDOFF_EVIDENCE",
+      "omitted": {}
+    },
+    "citations": [
+      {
+        "source_id": "H-41",
+        "memo": "cross-desk-delivery",
+        "edition": 4,
+        "section": 41,
+        "desk": "maple",
+        "duty": "both",
+        "cutoff": 1790019200,
+        "quote": "交接窗口在晚餐前关闭。",
+        "span": [
+          0,
+          11
+        ],
+        "controls": {
+          "station": "maple",
+          "memo_edition": 4,
+          "contact_window": 1790019200,
+          "accepted_modes": [
+            "fridge",
+            "locker"
+          ],
+          "approval_required": true
+        },
+        "corroboration": {
+          "primary_lane": 1,
+          "confirming_lane": 1,
+          "plan_minutes": 20,
+          "section": 41,
+          "lead_minutes": 21,
+          "retrieval_weight": 0.17916667
+        },
+        "placement": {
+          "original_position": 1,
+          "accepted_unit": "maple",
+          "edition": 4,
+          "section": 41,
+          "authority_status": "DECLARED"
+        }
+      },
+      {
+        "source_id": "H-18",
+        "memo": "cross-desk-delivery",
+        "edition": 5,
+        "section": 18,
+        "desk": "all",
+        "duty": "both",
+        "cutoff": 1790019200,
+        "quote": "交接时先报清餐批次和接收时间。",
+        "span": [
+          0,
+          15
+        ],
+        "controls": {
+          "station": "all",
+          "memo_edition": 5,
+          "contact_window": 1790019200,
+          "accepted_modes": [
+            "fridge",
+            "locker"
+          ],
+          "approval_required": true
+        },
+        "corroboration": {
+          "primary_lane": null,
+          "confirming_lane": 2,
+          "plan_minutes": 20,
+          "section": 18,
+          "lead_minutes": 25,
+          "retrieval_weight": 0.11979167
+        },
+        "placement": {
+          "original_position": 2,
+          "accepted_unit": "all",
+          "edition": 5,
+          "section": 18,
+          "authority_status": "DECLARED"
+        }
+      },
+      {
+        "source_id": "H-18",
+        "memo": "cross-desk-delivery",
+        "edition": 5,
+        "section": 18,
+        "desk": "all",
+        "duty": "both",
+        "cutoff": 1790019200,
+        "quote": "签收后写入当日交接本。",
+        "span": [
+          16,
+          27
+        ],
+        "controls": {
+          "station": "all",
+          "memo_edition": 5,
+          "contact_window": 1790019200,
+          "accepted_modes": [
+            "fridge",
+            "locker"
+          ],
+          "approval_required": true
+        },
+        "corroboration": {
+          "primary_lane": null,
+          "confirming_lane": 2,
+          "plan_minutes": 20,
+          "section": 18,
+          "lead_minutes": 25,
+          "retrieval_weight": 0.11979167
+        },
+        "placement": {
+          "original_position": 3,
+          "accepted_unit": "all",
+          "edition": 5,
+          "section": 18,
+          "authority_status": "DECLARED"
+        }
+      }
+    ],
+    "evidence": {
+      "retrieval": {
+        "reason": "RECALLED",
+        "returned": 2,
+        "lanes": {
+          "register": {
+            "qualified": 2,
+            "selected": 2
+          },
+          "desk-procedure": {
+            "qualified": 1,
+            "selected": 1
+          },
+          "phrase-lines": {
+            "qualified": 2,
+            "selected": 2
+          }
+        },
+        "agreement": {
+          "multi_source": 2,
+          "exclusive": {},
+          "largest_rank_gap": 1,
+          "rank_ceiling": {
+            "register": [
+              1,
+              2
+            ],
+            "desk-procedure": [
+              1,
+              1
+            ],
+            "phrase-lines": [
+              1,
+              2
+            ]
+          }
+        }
+      },
+      "availability": "VISIBLE_SCOPE_ONLY"
+    },
+    "answer": "交接窗口在晚餐前关闭。 [cross-desk-delivery §41]\n交接时先报清餐批次和接收时间。 [cross-desk-delivery §18]\n签收后写入当日交接本。 [cross-desk-delivery §18]",
+    "coverage": {
+      "maple": {
+        "sources": [
+          "cross-desk-delivery"
+        ],
+        "seconds_remaining": 3200,
+        "duties": [
+          "both"
+        ]
+      },
+      "all": {
+        "sources": [
+          "cross-desk-delivery"
+        ],
+        "seconds_remaining": 3200,
+        "duties": [
+          "both"
+        ]
+      }
+    },
+    "context": {
+      "desk": "maple",
+      "duty": "receive"
+    },
+    "handoff_audit": {
+      "region": "",
+      "requested_desk": "maple",
+      "valid_bounds": [
+        1790016000,
+        1790019200
+      ],
+      "issues": [
+        {
+          "memo": "cross-desk-delivery",
+          "edition": 4,
+          "section": 41,
+          "operation": "H-41"
+        },
+        {
+          "memo": "cross-desk-delivery",
+          "edition": 5,
+          "section": 18,
+          "operation": "H-18"
+        },
+        {
+          "memo": "cross-desk-delivery",
+          "edition": 5,
+          "section": 18,
+          "operation": "H-18"
+        }
+      ],
+      "column_values": {
+        "memo": [
+          "cross-desk-delivery"
+        ],
+        "edition": [
+          4,
+          5
+        ],
+        "section": [
+          18,
+          41
+        ]
+      },
+      "unset_fields": []
+    },
+    "trace": {
+      "id": "revision-request",
+      "query": "转介 交接",
+      "registered_scope": "",
+      "edition_sources": {
+        "catalog": 2,
+        "dictionary": 1,
+        "policy": 2,
+        "signals": 2
+      },
+      "decided": "HANDOFF_EVIDENCE",
+      "result_digest": "6f8bb9d5bbd687a60e4e31579a31176e564634484b653d6610856a0ebc0ef2f9",
+      "business_digest": "25852579082e1442f2036f4eaaaa6e31f7ce2639e3f69c2ac508bddb81fc9ad2"
+    }
+  },
+  "previous_receipt": "RECEIPT_EXPIRED"
+}

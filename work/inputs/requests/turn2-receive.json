@@ -1,0 +1,15 @@
+{
+  "id": "turn-receive-followup",
+  "text": "那么口径换成接收站：保温袋的温控记录和中文表格照旧要带，接收台现在怎么交接？",
+  "at": 1790005800,
+  "start": 1790016000,
+  "stop": 1790019200,
+  "limit": 4,
+  "filters": {
+    "desk": "maple",
+    "duty": "receive",
+    "temperature_log": 1,
+    "form_language": "zh-cn"
+  },
+  "prior": "turn-send-opening"
+}

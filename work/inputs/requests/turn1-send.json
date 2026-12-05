@@ -1,0 +1,14 @@
+{
+  "id": "turn-send-opening",
+  "text": "餐单移交之后，枫桥发出站的保温袋温控记录和中文交接表格按什么规程办理？",
+  "at": 1790003900,
+  "start": 1790016000,
+  "stop": 1790019200,
+  "limit": 4,
+  "filters": {
+    "desk": "maple",
+    "duty": "send",
+    "temperature_log": 1,
+    "form_language": "zh-cn"
+  }
+}

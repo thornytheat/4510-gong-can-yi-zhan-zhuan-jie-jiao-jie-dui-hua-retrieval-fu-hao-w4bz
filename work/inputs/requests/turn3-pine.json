@@ -1,0 +1,14 @@
+{
+  "id": "turn-pine-empty",
+  "text": "柏林街接收站的转介交接怎么办？",
+  "at": 1790005800,
+  "start": 1790016000,
+  "stop": 1790019200,
+  "limit": 4,
+  "filters": {
+    "desk": "pine",
+    "duty": "receive",
+    "temperature_log": 1,
+    "form_language": "zh-cn"
+  }
+}

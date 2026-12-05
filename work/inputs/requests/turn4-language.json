@@ -1,0 +1,14 @@
+{
+  "id": "turn-lang-missing",
+  "text": "接收台转介交接需要英文表格吗？",
+  "at": 1790005800,
+  "start": 1790016000,
+  "stop": 1790019200,
+  "limit": 4,
+  "filters": {
+    "desk": "maple",
+    "duty": "receive",
+    "temperature_log": 1,
+    "form_language": "en-US"
+  }
+}

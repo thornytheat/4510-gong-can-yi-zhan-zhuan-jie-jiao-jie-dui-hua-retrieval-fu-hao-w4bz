@@ -1,0 +1,11 @@
+{
+  "ticket": "restriction-notice",
+  "channel": "policy",
+  "base": 1,
+  "operations": [
+    {
+      "key": "limited-reader",
+      "op": "retire"
+    }
+  ]
+}

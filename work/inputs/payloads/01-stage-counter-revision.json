@@ -1,0 +1,125 @@
+{
+  "ticket": "counter-revision",
+  "channel": "catalog",
+  "base": 1,
+  "operations": [
+    {
+      "key": "H-18",
+      "title": "共餐转介 接收台交接",
+      "content": "交接时先报清餐批次和接收时间。\n签收后写入当日交接本。\n本条目由值班人员复核。",
+      "aliases": [
+        "转介 交接"
+      ],
+      "region": "east",
+      "family": "ask-handoff",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "memo": "cross-desk-delivery",
+        "edition": 5,
+        "section": 18,
+        "desk": "all",
+        "duty": "both",
+        "lead_minutes": 25,
+        "plan_minutes": 20,
+        "steps": [
+          "交接",
+          "保温袋",
+          "签收",
+          "转介"
+        ],
+        "transfers": [
+          "fridge",
+          "locker"
+        ],
+        "accepts_temp_log": 1,
+        "form_languages": [
+          "zh-cn"
+        ]
+      }
+    },
+    {
+      "key": "unclear-entry",
+      "title": "共餐转介 接收台交接",
+      "content": "交接时先报清餐批次和接收时间。\n签收后写入当日交接本。\n本条目由值班人员复核。",
+      "aliases": [
+        "转介 交接"
+      ],
+      "region": "east",
+      "family": "ask-handoff",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "memo": "cross-desk-delivery",
+        "edition": 5,
+        "section": 18,
+        "desk": "all",
+        "duty": "both",
+        "lead_minutes": 25,
+        "plan_minutes": 20,
+        "steps": [
+          "交接",
+          "保温袋",
+          "签收",
+          "转介"
+        ],
+        "unexpected": "??",
+        "transfers": [
+          "fridge",
+          "locker"
+        ],
+        "accepts_temp_log": 1,
+        "form_languages": [
+          "zh-cn"
+        ]
+      }
+    },
+    {
+      "key": "H-18",
+      "title": "共餐转介 接收台交接",
+      "content": "交接时先报清餐批次和接收时间。\n签收后写入当日交接本。\n本条目由值班人员复核。",
+      "aliases": [
+        "转介 交接"
+      ],
+      "region": "east",
+      "family": "ask-handoff",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "memo": "cross-desk-delivery",
+        "edition": 5,
+        "section": 18,
+        "desk": "all",
+        "duty": "both",
+        "lead_minutes": 25,
+        "plan_minutes": 20,
+        "steps": [
+          "交接",
+          "保温袋",
+          "签收",
+          "转介"
+        ],
+        "transfers": [
+          "fridge",
+          "locker"
+        ],
+        "accepts_temp_log": 1,
+        "form_languages": [
+          "zh-cn"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "ticket": "counter-arrivals",
+  "channel": "signals",
+  "base": 1,
+  "operations": [
+    {
+      "key": "unsupported",
+      "subject": "H-18",
+      "schema": "unknown-v9",
+      "sampled": 1790005100,
+      "arrived": 1790005110,
+      "values": {
+        "window_open": 1,
+        "desk_minutes": 33
+      }
+    },
+    {
+      "key": "wrong-clock-order",
+      "subject": "H-18",
+      "schema": "meal-window.v1",
+      "sampled": 1790005100,
+      "arrived": 1790005000,
+      "values": {
+        "window_open": 1,
+        "desk_minutes": 33
+      }
+    },
+    {
+      "key": "fresh-counter",
+      "subject": "H-18",
+      "schema": "meal-window.v1",
+      "sampled": 1790005220,
+      "arrived": 1790005230,
+      "values": {
+        "window_open": 1,
+        "desk_minutes": 33
+      }
+    },
+    {
+      "key": "arrives-after-cutoff",
+      "subject": "H-18",
+      "schema": "meal-window.v1",
+      "sampled": 1790005400,
+      "arrived": 1790006000,
+      "values": {
+        "window_open": 1,
+        "desk_minutes": 33
+      }
+    }
+  ]
+}
